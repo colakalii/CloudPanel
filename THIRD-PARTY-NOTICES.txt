@@ -1,4 +1,4 @@
-CloudPanel 2.1.0
+CloudPanel 2.1.1
 Windows x64 third-party dependency notices
 
 ab_glyph 0.2.33 | Apache-2.0 | https://github.com/alexheretic/ab-glyph

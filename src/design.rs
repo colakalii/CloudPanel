@@ -200,13 +200,8 @@ pub fn draw(a: &mut Panel, ctx: &egui::Context) {
                 &p,
                 pos2(x + 61., y + 29.),
                 START,
-                concat!(
-                    "CloudPanel ",
-                    env!("CARGO_PKG_VERSION_MAJOR"),
-                    ".",
-                    env!("CARGO_PKG_VERSION_MINOR")
-                ),
-                23.,
+                concat!("CloudPanel ", env!("CARGO_PKG_VERSION")),
+                21.,
                 LIT,
             );
             let note = match a.state {
