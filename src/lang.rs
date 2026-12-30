@@ -63,7 +63,7 @@ if let Some(v)=s.strip_prefix(prefix).and_then(|v|v.strip_suffix(suffix)){let lo
 }
 #[test]
 fn catalog() {
-    assert_eq!(TRANSLATIONS.len(), 209);
+    assert_eq!(TRANSLATIONS.len(), 211);
     for (key, pair) in TRANSLATIONS.iter() {
         for val in pair {
             assert!(!val.is_empty());

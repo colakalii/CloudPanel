@@ -687,7 +687,7 @@ fn live(s: &mut Studio, ui: &mut Ui, dir: &Path) {
     }
     let read = |i| s.map.read(i);
     if s.mask & 4 != 0 {
-        card(ui, "7.1 motoru   /   48 kHz", |ui| {
+        card(ui, lang::tr("7.1 motoru   /   48 kHz"), |ui| {
             match lang::index() {
                 1 => {
                     ui.label(format!("CPU (one core)   {:.2}%        Output queue   {:.1} ms        Dropped frames   {}        Empty buffers   {}",read(6)as f32/100.,read(3)as f32/48.,read(4),read(5)));
