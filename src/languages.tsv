@@ -1,0 +1,209 @@
+Windows yönetici onayı bekleniyor…	Waiting for administrator approval…	Warte auf Administratorfreigabe…
+İşlem tamamlanamadı. USB durumunu ve görev kaydını kontrol edin.	Action failed. Check USB status and the task log.	Aktion fehlgeschlagen. USB-Status und Aufgabenprotokoll prüfen.
+Efektler kapalı. Aktarım sürüyor.	Effects off. Routing continues.	Effekte aus. Weiterleitung bleibt aktiv.
+Profil yazıldı ve ayarlar kaydedildi.	Profile applied and settings saved.	Profil angewendet und Einstellungen gespeichert.
+Profil yazıldı, ayarlar kaydedilemedi. {e}	Profile applied, but settings could not be saved. {e}	Profil angewendet. Speichern fehlgeschlagen. {e}
+APO dosyası yazılamadı • {e}	Could not write APO file • {e}	APO-Datei nicht gespeichert • {e}
+Cloud III  •  Ses paneli	Cloud III  •  Audio panel	Cloud III  •  Audiosteuerung
+Hazır	Ready	Bereit
+Oynatma ve aktarım	Playback and routing	Wiedergabe und Weiterleitung
+USB kurtarma	USB recovery	USB-Wiederherstellung
+Profil ve sistem tepsisi	Profiles and system tray	Profile und Infobereich
+7.1 aktarımı durdu	7.1 routing stopped	7.1 gestoppt
+Oyun çıkışı    NGENUITY - 8 Channel Spatial    /    HyperX Cloud III	Game output    NGENUITY - 8 Channel Spatial    /    HyperX Cloud III	Spielausgabe    NGENUITY - 8 Channel Spatial    /    HyperX Cloud III
+Windows ses ayarları	Windows sound settings	Windows-Sound
+APO aygıt seçimi	APO device selection	APO-Geräte
+Equalizer APO indir	Get Equalizer APO	Equalizer APO laden
+Kurtarma kurulu değil	Recovery not installed	Wiederherstellung nicht installiert
+Açılışta yalnızca kayıtlı USB bağlantısındaki Kod 43 tanımlayıcı hatasını onarır.	Startup repair only handles USB descriptor failures with Code 43 on the saved port.	Starthilfe nur bei USB-Deskriptorfehlern mit Code 43 am gespeicherten Anschluss.
+Kurtarmayı kaldır	Remove recovery	Starthilfe entfernen
+Açılış onarımını kur	Install startup repair	Starthilfe installieren
+Açılış görevi kaldırıldı.	Startup task removed.	Startaufgabe entfernt.
+Açılış görevi kaydedildi.	Startup task saved.	Startaufgabe gespeichert.
+Günlüğü aç	Open log	Protokoll öffnen
+Şimdi onar	Repair now	Reparieren
+USB ses arabirimi hazır.	USB audio interface ready.	USB-Audioschnittstelle bereit.
+X paneli sistem tepsisine gizler. Simgeye tıklayarak geri açabilirsin.	X hides the panel in the system tray. Click the icon to reopen it.	X blendet das Fenster aus. Klicke zum Öffnen auf das Symbol im Infobereich.
+Tepsi simgesi oluşturulamadı. X paneli kapatır.	Tray icon unavailable. X closes the panel.	Kein Symbol im Infobereich. X schließt das Fenster.
+Sağ tık menüsünden paneli kapatsan da bağımsız 7.1 aktarımı devam eder.	7.1 routing continues even after you exit from the tray menu.	Die 7.1-Weiterleitung läuft auch nach dem Beenden über das Symbol weiter.
+APO profili dışa aktar	Export APO profile	APO-Profil exportieren
+Profil klasörü	Profile folder	Profilordner
+Panelden çık	Exit panel	Beenden
+USB hatası • Kod 43	USB error • Code 43	USB-Fehler • Code 43
+USB bulunamadı	USB not detected	USB nicht erkannt
+Farklı USB bağlantısı	Different USB port	Anderer USB-Port
+USB bekleniyor	Waiting for USB	Warte auf USB
+Uzaktan Ses • RDP	Remote Audio • RDP	Remoteaudio • RDP
+Ses çıkışı görünmüyor	Audio output unavailable	Keine Audioausgabe
+USB bağlı   /   48 kHz	USB connected   /   48 kHz	USB verbunden   /   48 kHz
+Sessizde	Muted	Stumm
+Kulaklık sesi	Headset volume	Lautstärke
+Ses düzeyi kullanılamıyor	Volume unavailable	Pegel nicht verfügbar
+Stereo çıkış	Stereo output	Stereoausgabe
+Ses aygıtı bekleniyor	Waiting for audio	Warte auf Audio
+Aktarımı durdur	Stop routing	7.1 stoppen
+7.1 aktarımını aç	Start 7.1 routing	7.1 starten
+Aktarım durdu. Windows çıkışını Cloud III olarak seçin.	Routing stopped. Select Cloud III as your Windows output.	Weiterleitung beendet. Cloud III in Windows als Ausgabe wählen.
+7.1 aktarımı başlatıldı.	7.1 routing started.	7.1 gestartet.
+Efektleri kapat	Effects off	Effekte aus
+Sıfırla	Reset	Zurücksetzen
+Ayarlar sıfırlandı. Sese uygula ile etkinleştir.	Settings reset. Select Apply to activate them.	Zurückgesetzt. Mit Übernehmen aktivieren.
+Kaydet	Save	Speichern
+Sese uygula	Apply	Übernehmen
+Ses alanı	Soundstage	Klangraum
+Stereoya geç	Use stereo	Stereo
+Sanal 7.1 aç	Virtual 7.1	Virtuelles 7.1
+Genişlik	Width	Breite
+Mesafe	Distance	Abstand
+Uygulama başına işle	Per-app processing	Pro App
+Yan ve arka kanalları değiştir	Swap side and rear	Seite und hinten tauschen
+Çapraz besleme	Crossfeed	Crossfeed
+Ton ve denge	Tone and balance	Klang und Balance
+Bas güçlendirme	Bass boost	Bassverstärkung
+Konuşma netliği	Voice clarity	Sprachklarheit
+Sol / sağ denge	Left / right balance	Balance links / rechts
+Kazanç • bozulma riski	Gain • clipping risk	Pegel • Übersteuerung
+Ses kazancı	Gain	Verstärkung
+Ekolayzır	Equalizer	Equalizer
+Otomatik oyun profilleri	Auto game profiles	Automatische Spielprofile
+Oyun açılınca EQ uygulanır ve bildirim gönderilir. Kapanınca önceki profil geri gelir. MW4, ortak CoD HQ işlemini de tanır.	Apply the EQ and notify on game launch. Restore the previous profile on exit. MW4 also matches CoD HQ.	Beim Spielstart EQ anwenden und benachrichtigen. Nach Spielende vorheriges Profil laden. MW4 erkennt auch CoD HQ.
+Ön kazanç    {} dB	Preamp    {} dB	Vorstufe    {} dB
+Konuşma	Speech	Sprache
+Tam panel	Full panel	Vollansicht
+Kulaklık	Headset	Headset
+Efektleri aç	Effects on	Effekte ein
+Ses motoru	Audio engine	Audio-Engine
+Oyunlar ve profiller	Games & profiles	Spiele & Profile
+Mikrofon ve sohbet	Mic & chat	Mikro & Chat
+Canlı analiz	Live analysis	Live-Analyse
+Kişiselleştir	Customize	Anpassen
+Kısayol kullanımda. Başka bir uygulamayı kontrol et.	Shortcut already in use. Check other apps.	Tastenkürzel bereits belegt. Andere Apps prüfen.
+01   /   Yön ve mesafe	01   /   Direction and distance	01   /   Richtung und Abstand
+Rust efektleri 7.1 aktarımı üzerinden çalışır. Değişiklikleri Sese uygula ile etkinleştir.	Rust effects require 7.1 routing. Select Apply to activate changes.	Rust-Effekte benötigen die 7.1-Weiterleitung. Änderungen mit Übernehmen aktivieren.
+Ekolayzırı devre dışı bırak • bantları koru	Bypass EQ • keep band settings	EQ umgehen • Bandwerte behalten
+Stereo • oyun içi kulaklık işleme için çapraz beslemeyi atla	Stereo • skip crossfeed when the game processes headphone audio	Stereo • Crossfeed bei Kopfhörerklang im Spiel umgehen
+Parametrik HRTF • yönlere göre kulak kepçesi yansımaları	Parametric HRTF • directional outer-ear reflections	Parametrische HRTF • richtungsabhängige Ohrmuschelreflexionen
+Sanal yükseklik	Virtual height	Virtuelle Höhe
+7.1 yatay düzlemini renklendirir. Oyundan nesne yüksekliği verisi almaz.	Changes the horizontal 7.1 mix. The game supplies no object height data.	Verändert den horizontalen 7.1-Mix. Das Spiel liefert keine Höheninformationen.
+Adım vurgusu • düşük seviyedeki orta ve üst frekanslar	Footstep boost • quiet mids and highs	Schritte hervorheben • leise Mitten und Höhen
+Vurgu	Boost	Stärke
+Gece modu • yüksek sesleri kıs, düşük sesleri öne çıkar	Night mode • reduce loud sounds and lift quiet ones	Nachtmodus • laute Töne absenken und leise anheben
+Derin bas • düşük frekansları güçlendir	Deep bass • enhance low frequencies	Tiefbass • tiefe Frequenzen anheben
+Akıllı sınırlayıcı • iki kanalı birlikte sınırla	Smart limiter • limit both channels together	Intelligenter Limiter • beide Kanäle gemeinsam begrenzen
+Sınırlayıcı APO öncesinde çalışır. Adım vurgusu aynı frekanstaki diğer sesleri de etkiler.	The limiter runs before APO. Footstep boost affects other sounds in the same frequency range.	Der Limiter arbeitet vor APO. Die Schrittverstärkung erfasst auch andere Töne im selben Frequenzbereich.
+Oyun eşleştirmeleri	Game assignments	Spielzuordnung
+Oyunu algıla ve profili otomatik uygula	Detect games and apply profiles automatically	Spiele erkennen und Profile automatisch anwenden
+CS2 için otomatik stereo • oyun içi 3B ses açıksa kullan	Auto stereo for CS2 • use with in-game 3D audio	Automatisches Stereo für CS2 • bei 3D-Audio im Spiel
+Profil bildirimlerini sustur	Mute profile notifications	Profilhinweise ausblenden
+Bu oyunu atla	Skip this game	Dieses Spiel überspringen
+Ayarları getir	Load settings	Einstellungen laden
+Önizleme yüklendi.	Preview loaded.	Vorschau geladen.
+Bu oyuna kaydet	Save for this game	Für dieses Spiel speichern
+Sonraki otomatik geçiş için kaydedildi.	Saved for the next automatic switch.	Für den nächsten automatischen Wechsel gespeichert.
+Önerileni geri yükle	Restore recommendation	Empfehlung laden
+Önerilen profil kaydedildi.	Recommended profile saved.	Empfohlenes Profil gespeichert.
+Öneri • Oyun içi yön sesi, stereo ve sınırlayıcı	Recommended • in-game positioning, stereo and limiter	Empfohlen • Ortung im Spiel, Stereo und Limiter
+Öneri • Stereo, %15 adım vurgusu ve sınırlayıcı	Recommended • stereo, 15% footstep boost and limiter	Empfohlen • Stereo, 15 % Schrittverstärkung und Limiter
+Öneri • 7.1 kaynak, oyun içi kulaklık sanallaştırması kapalı, HRTF ve %25 adım vurgusu	Recommended • 7.1 source, in-game virtualization off, HRTF and 25% footstep boost	Empfohlen • 7.1-Quelle, Virtualisierung im Spiel aus, HRTF und 25 % Schrittverstärkung
+EQ, genişlik, mesafe ve ses motoru ayarlarını düzenleyip bu oyuna kaydet. Çıkışta önceki profil geri gelir.	Adjust EQ, width, distance and effects, then save for this game. The previous profile returns on exit.	EQ, Breite, Abstand und Effekte für dieses Spiel speichern. Nach Spielende wird das vorherige Profil geladen.
+Kişisel profiller   /   .cloud	Personal profiles   /   .cloud	Eigene Profile   /   .cloud
+Profil adı	Profile name	Profilname
+Kaydet ve dışa aktar	Save and export	Speichern und exportieren
+Harf, rakam, boşluk, - veya _ kullan.	Use letters, digits, spaces, - or _.	Buchstaben, Ziffern, Leerzeichen, - oder _ verwenden.
+Profil klasörüne kaydedildi.	Saved to the profiles folder.	Im Profilordner gespeichert.
+Klasörü aç	Open folder	Ordner öffnen
+Profil yüklendi. Sese uygula ile etkinleştir.	Profile loaded. Select Apply to activate it.	Profil geladen. Mit Übernehmen aktivieren.
+Geçersiz profil.	Invalid profile.	Ungültiges Profil.
+İçe aktarılacak .cloud dosyasının yolu	Path to the .cloud file	Pfad zur .cloud-Datei
+İçe aktar	Import	Importieren
+Önizleme yüklendi. Kalıcı olması için kaydet.	Preview loaded. Save to keep it.	Vorschau geladen. Zum Behalten speichern.
+Dosya açılamadı veya profil geçersiz.	Could not open file or invalid profile.	Datei nicht lesbar oder Profil ungültig.
+Vurgu rengi	Accent color	Akzentfarbe
+Turkuaz	Turquoise	Türkis
+Lavanta	Lavender	Lavendel
+Kehribar	Amber	Bernstein
+Buz	Ice	Eis
+Hızlı erişim	Quick access	Schnellzugriff
+X ile tepsiye gizlemek yerine paneli kapat	Exit the panel when closing the window	Beim Schließen des Fensters die App beenden
+Windows açılışında tepside başlat	Start in the system tray with Windows	Mit Windows im Infobereich starten
+Genel klavye kısayollarını etkinleştir	Enable global shortcuts	Globale Tastenkürzel aktivieren
+Ctrl + Alt + F9 / F10     Önceki ve sonraki EQ profili	Ctrl + Alt + F9 / F10     Previous and next EQ profile	Strg + Alt + F9 / F10     Vorheriges und nächstes EQ-Profil
+Ctrl + Alt + F11              Oynatma efektlerini kapat veya aç	Ctrl + Alt + F11              Toggle playback effects	Strg + Alt + F11              Wiedergabeeffekte umschalten
+Mini ses paneline geç	Open mini panel	Mini-Panel öffnen
+Mini paneli saat yanındaki simgenin sağ tık menüsünden de açabilirsin.	You can also right-click the tray icon to open the mini panel.	Das Mini-Panel lässt sich auch per Rechtsklick auf das Symbol im Infobereich öffnen.
+Cloud III   /   Doğrudan mikrofon	Cloud III   /   Physical microphone	Cloud III   /   Physisches Mikrofon
+Mikrofon seviyesi	Microphone level	Mikrofonpegel
+Sessiz	Mute	Stumm
+Fiziksel mikrofonu doğrudan yönetir. Bu sayfadaki değişiklikler anında uygulanır.	Changes to the physical microphone take effect immediately.	Änderungen am physischen Mikrofon werden sofort wirksam.
+Cloud III mikrofonu bulunamadı.	Cloud III microphone not found.	Cloud III-Mikrofon nicht gefunden.
+HyperX Virtual Audio   /   Rust mikrofon efektleri	HyperX Virtual Audio   /   Rust microphone effects	HyperX Virtual Audio   /   Mikrofoneffekte in Rust
+CloudVoice • HyperX sanal girişindeki dip gürültüsünü temizle	CloudVoice • remove noise from the HyperX virtual input	CloudVoice • Rauschen am virtuellen HyperX-Eingang entfernen
+Sürücüden sonra uygulanır. Kalıcıdır ve fiziksel mikrofonu etkilemez.	Applied after the driver. Persists without changing the physical microphone.	Wirkt nach dem Treiber. Bleibt gespeichert und verändert das physische Mikrofon nicht.
+CloudVoice açık.	CloudVoice on.	CloudVoice aktiv.
+CloudVoice kapalı.	CloudVoice off.	CloudVoice aus.
+CloudVoice yapılandırması bulunamadı.	CloudVoice configuration not found.	CloudVoice-Konfiguration nicht gefunden.
+İşlenmiş sesi HyperX mikrofonuna gönder	Send processed audio to the HyperX microphone	Bearbeitetes Signal an das HyperX-Mikrofon senden
+Kendi sesimi kulaklıkta dinle	Monitor my voice in the headset	Eigene Stimme im Kopfhörer hören
+Uyarlamalı gürültü azaltma	Adaptive noise reduction	Adaptive Rauschminderung
+Gürültü kapısı	Noise gate	Noise-Gate
+Konuşma EQ’su	Voice EQ	Sprach-EQ
+Kompresör	Compressor	Kompressor
+Otomatik kazanç	Automatic gain	Automatische Verstärkung
+Dinleme	Monitor	Mithören
+Eşik	Threshold	Schwelle
+Tiz	Treble	Höhen
+Mikrofon işleme kapalı	Microphone processing off	Mikrofonverarbeitung aus
+İşlenmiş ses için Discord veya oyunda NGENUITY - Microphone seç. Tepsiye gizlendiğinde sürer. Panelden çıkınca durur.	Select NGENUITY - Microphone in Discord or your game. Processing continues in the tray and stops when you exit.	In Discord oder im Spiel NGENUITY - Microphone wählen. Die Verarbeitung läuft im Infobereich weiter und endet beim Beenden.
+CloudVoice ayarı kalıcıdır. Gönderim kapalıyken fiziksel mikrofonu seç.	CloudVoice settings persist. Select the physical microphone when routing is off.	CloudVoice bleibt gespeichert. Bei deaktivierter Weiterleitung das physische Mikrofon wählen.
+Oyun ve Discord   /   Windows oturumları	Game and Discord   /   Windows sessions	Spiel und Discord   /   Windows-Sitzungen
+Oyunlar	Games	Spiele
+Seviyeyi ayarla	Set level	Pegel setzen
+Açık ses oturumu bulunamadı.	No active audio session found.	Keine aktive Audiositzung gefunden.
+{n} oturum güncellendi.	Sessions updated • {n}	Aktualisierte Sitzungen • {n}
+Windows, uygulama sesini saklar. Denetimi kapatmak son seviyeyi değiştirmez.	Windows keeps the application volume when you turn this control off.	Windows behält die App-Lautstärke auch bei deaktivierter Steuerung bei.
+FFT spektrumu	FFT spectrum	FFT-Spektrum
+7.1 haritası	7.1 map	7.1-Karte
+Performans	Performance	Leistung
+7.1 motoru bekleniyor…	Waiting for the 7.1 engine…	Warte auf die 7.1-Engine…
+CPU (tek çekirdek)   %{:.2}        Çıkış kuyruğu   {:.1} ms        Atlanan kare   {}        Boş tampon   {}	CPU (one core)   {:.2}%        Output queue   {:.1} ms        Dropped frames   {}        Empty buffers   {}	CPU (ein Kern)   {:.2} %        Puffer   {:.1} ms        Verlorene Frames   {}        Leere Puffer   {}
+Kuyruk süresi toplam gecikmenin yalnızca bir kısmıdır. Saat uyumu için yeniden örneklenen kare farkı  {}	Queue time is only part of total latency. Frame difference from clock correction   {}	Pufferzeit ist nur ein Teil der Latenz. Frame-Differenz durch Taktanpassung   {}
+Stereo toplamı   /   512 nokta	Stereo sum   /   512 points	Stereosumme   /   512 Punkte
+Giriş kanalları   /   tepe seviye	Input channels   /   peak levels	Eingangskanäle   /   Spitzenpegel
+Son görevde onarım sonrası USB sesi hazırdı.	USB audio was ready after the last repair.	USB-Audio war nach der letzten Reparatur bereit.
+Son görevde USB sürücüsü çalışıyordu. Müdahale gerekmedi.	The USB driver was working. No repair was needed.	USB-Treiber aktiv. Keine Reparatur erforderlich.
+Son görevde Kod 43 devam etti. Günlüğü inceleyin.	Code 43 persisted. Check the log.	Code 43 besteht weiterhin. Protokoll prüfen.
+Son görevde ses arabirimi başlamadı.	The audio interface did not start.	Die Audioschnittstelle wurde nicht gestartet.
+Son görevde hedef aygıt bulunamadı.	The target device was not found.	Das Zielgerät wurde nicht gefunden.
+Son görevde kulaklık farklı bir USB yuvasındaydı.	The headset was in a different USB port.	Das Headset war an einem anderen USB-Port angeschlossen.
+Henüz okunabilir bir görev sonucu yok.	No task result available yet.	Noch kein Aufgabenergebnis vorhanden.
+Cloud III • Ses paneli	Cloud III • Audio panel	Cloud III • Audiosteuerung
+Mini ses paneli	Mini panel	Mini-Panel
+Cloud III panelini aç	Open Cloud III	Cloud III öffnen
+Kısayol kullanımda. Kısayollar etkinleştirilemedi.	Shortcut in use. Hotkeys could not be enabled.	Tastenkürzel belegt. Aktivierung fehlgeschlagen.
+Cloud III • Ekolayzır	Cloud III • Equalizer	Cloud III • Equalizer
+Önceki ses profili geri yüklendi.	Previous audio profile restored.	Vorheriges Audioprofil wiederhergestellt.
+{} profili uygulandı.	{} profile applied.	Profil {} aktiviert.
+Profil işlemi başarısız. {e}	Profile action failed. {e}	Profilaktion fehlgeschlagen. {e}
+Efektler kapalı	Effects off	Effekte aus
+Efektler açık	Effects on	Effekte ein
+Otomatik başlatma kaydedilemedi	Could not save startup settings	Autostart nicht gespeichert
+Otomatik başlatma değiştirilemedi	Could not update startup settings	Autostart nicht geändert
+İşleme açık	Processing active	Verarbeitung aktiv
+Mikrofon kapalı	Microphone off	Mikrofon aus
+Mikrofon yolu açılamadı • {e}	Microphone routing failed • {e}	Mikrofonverbindung fehlgeschlagen • {e}
+NGENUITY - Microphone devre dışı	NGENUITY - Microphone is disabled	NGENUITY - Microphone ist deaktiviert
+CloudVoice yapılandırması bulunamadı veya değiştirildi.	CloudVoice configuration missing or modified.	CloudVoice-Konfiguration fehlt oder wurde geändert.
+Düz	Flat	Neutral
+Müzik	Music	Musik
+Bas	Bass	Bass
+Aynı adlı başka bir profil var	A profile with this name already exists	Profilname bereits vorhanden
+Beklenen biçim {n} kanal 48 kHz. Bulunan {} kanal {} Hz	Expected {n} channels at 48 kHz. Found {} channels at {} Hz	Erwartet sind {n} Kanäle mit 48 kHz. Gefunden wurden {} Kanäle mit {} Hz
+7.1 aktarılıyor • 48 kHz	7.1 running • 48 kHz	7.1 aktiv • 48 kHz
+7.1 hazır • oyun bekleniyor	7.1 ready • waiting for game	7.1 bereit • Warte auf Spiel
+7.1 hazır • 48 kHz • Cloud III	7.1 ready • 48 kHz • Cloud III	7.1 bereit • 48 kHz • Cloud III
+Bağlantı bekleniyor • {e}	Waiting for connection • {e}	Warte auf Verbindung • {e}
+02   /   Dinamikler	02   /   Dynamics	02   /   Dynamik
+Dil	Language	Sprache
+Kaydedildi • {}	Saved • {}	Gespeichert • {}
+Dil kaydedilemedi.	Could not save language.	Sprache nicht gespeichert.
+Cloud III ve HyperX 7.1 aygıtlarının bağlı olduğunu doğrula.	Check the Cloud III and HyperX 7.1 devices.	Cloud III und HyperX 7.1 prüfen.
