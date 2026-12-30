@@ -1,8 +1,54 @@
-# CloudPanel 2.1
+<p align="center">
+  <img src="docs/images/logo.png" width="104" height="104" alt="CloudPanel headphones and equalizer logo">
+</p>
 
-A Windows audio control panel for the wired HyperX Cloud III USB headset, written in Rust. Independent project. HyperX and HP do not maintain or endorse this software.
+<h1 align="center">CloudPanel 2.1</h1>
 
-[Download the Windows x64 release](https://github.com/colakalii/CloudPanel/releases/latest)
+<p align="center">
+  <strong>Audio controls for the wired HyperX Cloud III</strong><br>
+  Windows x64 &nbsp;·&nbsp; Rust &nbsp;·&nbsp; Türkçe / English / Deutsch
+</p>
+
+<p align="center">
+  <a href="https://github.com/colakalii/CloudPanel/releases/latest/download/CloudPanel.exe"><strong>Download CloudPanel.exe</strong></a>
+  &nbsp; · &nbsp; <a href="https://github.com/colakalii/CloudPanel/releases/latest">Release files &amp; checksums</a>
+  &nbsp; · &nbsp; <a href="#getting-started">Setup guide</a>
+</p>
+
+![CloudPanel equalizer with the MW4 preset, eight-channel soundstage, width, distance and balance controls](docs/images/equalizer.png)
+
+Choose a game preset, adjust the ten EQ bands and set the width and distance of the virtual speakers. Save the mix for a game or switch profiles from the system tray.
+
+## Explore the panel
+
+Select a screenshot to view it at full size.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<strong>Audio engine</strong><br>
+<p>Adjust directional audio, highlight footsteps or limit loud peaks.</p>
+<a href="docs/images/engine.png"><img src="docs/images/engine.png" alt="HRTF, footstep boost, night mode, deep bass and limiter settings"></a>
+</td>
+<td width="50%" valign="top">
+<strong>Games &amp; profiles</strong><br>
+<p>Assign a mix to each game and restore your previous profile on exit.</p>
+<a href="docs/images/profiles.png"><img src="docs/images/profiles.png" alt="Automatic profile switching, CS2 recommendations and profile export"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<strong>Live analysis</strong><br>
+<p>Follow the frequency spectrum and compare all eight input channels. This example uses a synthetic test signal.</p>
+<a href="docs/images/analysis.png"><img src="docs/images/analysis.png" alt="FFT spectrum and 7.1 channel levels for a synthetic signal"></a>
+</td>
+<td width="50%" valign="top">
+<strong>Microphone &amp; chat</strong><br>
+<p>Monitor your voice, adjust CloudVoice noise reduction and set game and Discord levels independently.</p>
+<a href="docs/images/microphone.png"><img src="docs/images/microphone.png" alt="Microphone input, noise gate, compressor, monitoring and game and chat volume controls"></a>
+</td>
+</tr>
+</table>
 
 ## Language
 
@@ -11,7 +57,17 @@ Choose **Türkçe**, **English** or **Deutsch** in the top-right menu. The choic
 - **Türkçe** — Sağ üstteki dil menüsünü veya Kişiselleştir → Dil bölümünü kullan. Tercihin sonraki açılışta korunur.
 - **Deutsch** — Die Sprache lässt sich oben rechts oder unter Anpassen → Sprache ändern. Die Einstellung bleibt gespeichert.
 
+<details>
+<summary><strong>View language, theme and shortcut settings</strong></summary>
+
+![Customize screen with three languages, four accent colors, tray startup and global shortcuts](docs/images/customize.png)
+
+</details>
+
+
 ## Getting started
+
+CloudPanel is an independent project. HyperX and HP do not maintain or endorse it.
 
 1. Connect the wired headset with its USB adapter. Download CloudPanel.exe to a permanent folder and run it. Windows x64 is required. The executable is unsigned.
 2. Choose a profile and select **Apply**. The EQ requires Equalizer APO configured on the physical Cloud III playback endpoint. CloudPanel writes CloudIII-Panel.txt in the Equalizer APO configuration directory and adds an include when needed. Back up any existing custom configuration first.
